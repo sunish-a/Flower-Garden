@@ -1,12 +1,10 @@
 # My Garden - Flower Shop 🌸 
 
-## About My Garden.
+## My Garden.
 
 My Garden is a creative flower shop website showcasing handmade pipe cleaner flowers. This website showcases different flowers through an elegant, visually appealing and friendly website. 
 
-## About the Project
-
-My Garden is a static flower shop website designed to showcase the simple yet beautiful creative flowers. Unlike traditional flowers our flowers are more colourful and long-lasting decorative pieces that can be used as gifts or decorations.
+It is a static flower shop website designed to showcase the simple yet beautiful creative flowers. Unlike traditional flowers our flowers are more colourful and long-lasting decorative pieces that can be used as gifts or decorations.
 
 This website provides visitors with a virtual experience of the shop's products, to explore different flower arrangements and learn more about our collection.
 
